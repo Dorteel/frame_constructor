@@ -1,0 +1,8 @@
+pandas>=2.0
+jupyterlab>=4.0
+nltk>=3.8
+SPARQLWrapper>=2.0
+rdflib>=7.0
+requests>=2.31
+amrlib>=0.8.1
+Unidecode>=1.4

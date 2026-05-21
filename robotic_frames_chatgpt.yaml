@@ -1,0 +1,168 @@
+robotics_frames:
+
+  navigation_motion:
+    - Motion
+    - Self_motion
+    - Cause_motion
+    - Motion_directional
+    - Path_shape
+    - Arriving
+    - Departing
+    - Traversing
+    - Ride_vehicle
+    - Operate_vehicle
+    - Bringing
+    - Carry_goods
+    - Removing
+    - Placing
+    - Being_located
+    - Locative_relation
+    - Spatial_contact
+    - Spatial_co-location
+    - Orientation
+    - Direction
+    - Change_direction
+
+  manipulation:
+    - Manipulation
+    - Holding
+    - Grasp
+    - Touching
+    - Attaching
+    - Detaching
+    - Filling
+    - Emptying
+    - Cutting
+    - Breaking_apart
+    - Crushing
+    - Installing
+    - Connecting_architecture
+    - Closure
+    - Cause_to_open
+    - Cause_to_close
+    - Putting
+    - Taking
+    - Taking_out
+    - Apply_heat
+    - Change_of_state
+
+  perception:
+    - Perception_active
+    - Perception_experience
+    - Perception_body
+    - Perception_agentive
+    - Scrutiny
+    - Searching
+    - Seeking
+    - Inspecting
+    - Becoming_aware
+    - Categorization
+    - Differentiation
+    - Recognizing
+    - Identifying
+    - Color
+    - Shape
+    - Dimension
+    - Texture
+    - Sound_movement
+    - Odor
+
+  human_robot_interaction:
+    - Request
+    - Commanding
+    - Telling
+    - Statement
+    - Questioning
+    - Communication
+    - Conversation
+    - Contacting
+    - Assistance
+    - Cooperation
+    - Compliance
+    - Warning
+    - Teaching
+    - Guidance
+    - Permission
+    - Obligatedness
+    - Capability
+
+  planning_goals:
+    - Intentionally_act
+    - Attempt
+    - Activity_start
+    - Activity_stop
+    - Process_start
+    - Process_end
+    - Execute_plan
+    - Purpose
+    - Means
+    - Intention
+    - Goal
+    - Required_event
+    - Preventing
+    - Cause_to_start
+    - Cause_to_end
+    - Scheduling
+    - Waiting
+    - Choosing
+    - Deciding
+
+  household_service_robotics:
+    - Cleaning_up
+    - Cooking_creation
+    - Preparing
+    - Eating
+    - Serving
+    - Dressing
+    - Commerce_buy
+    - Commerce_pay
+    - Storage
+    - Gathering_up
+    - Tidying_up
+    - Using
+    - Wearing
+    - Grooming
+    - Feeding
+    - Washing
+
+  spatial_commonsense:
+    - Containment
+    - Support
+    - Part_whole
+    - Interior_profile_relation
+    - Frontier
+    - Boundary
+    - Relative_location
+    - Cardinal_numbers
+    - Quantified_mass
+    - Measure_volume
+    - Measure_area
+    - Possession
+    - Ownership
+
+  affordance_related:
+    - Capability
+    - Usefulness
+    - Purpose
+    - Using
+    - Means
+    - Functionality
+    - Employing
+    - Assistance
+
+core_robotics_frames:
+  - Motion
+  - Cause_motion
+  - Manipulation
+  - Placing
+  - Removing
+  - Being_located
+  - Spatial_contact
+  - Perception_active
+  - Searching
+  - Recognizing
+  - Intentionally_act
+  - Purpose
+  - Capability
+  - Request
+  - Assistance

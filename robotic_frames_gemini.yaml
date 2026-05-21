@@ -1,0 +1,41 @@
+# Simplified Robotics FrameNet Filter (Names Only)
+robotics_frames:
+
+  physical_manipulation:
+    - Placing
+    - Taking
+    - Manipulation
+    - Grooming
+    - Grinding_cutting_reshaping
+    - Attaching
+    - Detaching
+    - Cause_motion
+
+  navigation_motion:
+    - Motion
+    - Self_motion
+    - Navigating
+    - Arriving
+    - Departing
+    - Path_traveled
+    - Avoiding
+    - Following
+
+  spatial_kinematics:
+    - Change_direction
+    - Direction
+    - Locative_relation
+    - Part_orientational
+
+  perception_sensing:
+    - Perception_active
+    - Becoming_aware
+    - Locating
+    - Scrutiny
+
+  system_operations:
+    - Activity_start
+    - Activity_stop
+    - Process
+    - Operational_testing
+    - Being_operational

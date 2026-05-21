@@ -1,0 +1,34 @@
+# Python environment
+.venv/
+venv/
+ENV/
+env/
+
+# Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Notebook output/data directories
+outputs/
+
+# Large knowledgebase / ontology files
+owl/*.owl
+
+# Editor / system files
+*.swp
+*.swo
+.DS_Store
+
+# Local config
+.env
+.env.*
+
+# Code assistant cache
+.codex/
+
+# Git metadata should never be committed
+.git/
